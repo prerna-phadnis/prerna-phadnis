@@ -1,96 +1,66 @@
 <div align="center">
 
-<svg width="100%" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f0e17"/>
-      <stop offset="50%" style="stop-color:#1a1a2e"/>
-      <stop offset="100%" style="stop-color:#16213e"/>
-    </linearGradient>
-  </defs>
-  <rect width="900" height="180" fill="url(#bg)" rx="0"/>
-  <path d="M0,120 C150,160 300,80 450,120 C600,160 750,80 900,110 L900,180 L0,180 Z" fill="#0d1117" opacity="0.6"/>
-  <text x="450" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle">Hey, I'm Prerna!</text>
-  <text x="450" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#a78bfa" text-anchor="middle">Full-Stack Developer · AI &amp; ML Explorer</text>
-</svg>
+<img src="./assets/header.svg" width="100%" alt="Hey, I'm Prerna. I build AI agents that think, retrieve & act." />
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=500&lines=coffee.+code.+repeat.;full-stack+%2B+AI%2C+end+to+end;shipping+ideas+into+products" alt="Typing SVG" />
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=A78BFA&center=true&vCenter=true&width=600&lines=coffee.+code.+repeat.;teaching+LLMs+to+use+tools;RAG+%C2%B7+MCP+%C2%B7+multi-agent+systems" alt="coffee. code. repeat." /></a>
+
+<a href="https://www.linkedin.com/in/prernaphadnis/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=prerna-phadnis&style=flat-square&color=a78bfa&label=profile+views" alt="profile views" />
+
+</div>
 
 <br/>
 
-<!-- Profile Views + Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prerna%20Phadnis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prernaphadnis/)
-[![GitHub](https://img.shields.io/badge/GitHub-prerna--phadnis-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prerna-phadnis)
-![Profile Views](https://komarev.com/ghpvc/?username=prerna-phadnis&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
+### ~/whoami
 
-</div>
+```python
+from agents import Agent
 
+prerna = Agent(
+    name="Prerna Phadnis",
+    role="full-stack dev who fell down the AI rabbit hole",
+    tools=["mcp", "rag", "n8n", "fastapi", "react"],
+    memory="a vector db + way too much coffee",
+    currently_exploring=["multi-agent systems", "MCP servers", "agent evals"],
+)
 
----
+prerna.run("build agents that actually get things done")
+```
 
-## Tech Stack
+### ~/agentic-stack
 
-<div align="center">
+| layer | what I reach for |
+|:--|:--|
+| **agents** | ![LangGraph](https://img.shields.io/badge/LangGraph-1a1b27?style=flat-square&logo=langgraph&logoColor=a78bfa) ![CrewAI](https://img.shields.io/badge/CrewAI-1a1b27?style=flat-square&logo=crewai&logoColor=a78bfa) ![LangChain](https://img.shields.io/badge/LangChain-1a1b27?style=flat-square&logo=langchain&logoColor=a78bfa) |
+| **protocols** | ![MCP](https://img.shields.io/badge/MCP-1a1b27?style=flat-square&logo=modelcontextprotocol&logoColor=a78bfa) ![A2A](https://img.shields.io/badge/A2A-1a1b27?style=flat-square) ![Function Calling](https://img.shields.io/badge/Function%20Calling-1a1b27?style=flat-square) |
+| **retrieval** | ![RAG](https://img.shields.io/badge/RAG%20Pipelines-1a1b27?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-1a1b27?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-1a1b27?style=flat-square&logo=qdrant&logoColor=a78bfa) |
+| **models** | ![Claude](https://img.shields.io/badge/Claude-1a1b27?style=flat-square&logo=claude&logoColor=a78bfa) ![Gemini](https://img.shields.io/badge/Gemini-1a1b27?style=flat-square&logo=googlegemini&logoColor=a78bfa) ![GPT](https://img.shields.io/badge/GPT-1a1b27?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-1a1b27?style=flat-square&logo=ollama&logoColor=a78bfa) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1a1b27?style=flat-square&logo=huggingface&logoColor=a78bfa) |
+| **automation** | ![n8n](https://img.shields.io/badge/n8n-1a1b27?style=flat-square&logo=n8n&logoColor=a78bfa) ![OpenClaw](https://img.shields.io/badge/OpenClaw-1a1b27?style=flat-square) |
+| **ai dev tools** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-1a1b27?style=flat-square&logo=claude&logoColor=a78bfa) ![Cursor](https://img.shields.io/badge/Cursor-1a1b27?style=flat-square&logo=cursor&logoColor=a78bfa) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-1a1b27?style=flat-square&logo=githubcopilot&logoColor=a78bfa) |
+| **ml & data** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-1a1b27?style=flat-square&logo=tensorflow&logoColor=a78bfa) ![Pandas](https://img.shields.io/badge/Pandas-1a1b27?style=flat-square&logo=pandas&logoColor=a78bfa) ![NumPy](https://img.shields.io/badge/NumPy-1a1b27?style=flat-square&logo=numpy&logoColor=a78bfa) |
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### ~/classic-stack
 
-### AI / ML / Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-8B5CF6?style=for-the-badge&logoColor=white)
-![OpenClaw](https://img.shields.io/badge/OpenClaw-00B4D8?style=for-the-badge&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,js,java,react,nodejs,express,fastapi,flask,postgres,mysql,mongodb,docker,git,linux&perline=7&theme=dark" alt="Python, JavaScript, Java, React, Node.js, Express, FastAPI, Flask, PostgreSQL, MySQL, MongoDB, Docker, Git, Linux" />
 
-### Web Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-FF5733?style=for-the-badge&logoColor=white)
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
----
-
-## GitHub Stats
+### ~/stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=prerna-phadnis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prerna-phadnis&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+<!-- stats + snake are rebuilt nightly by .github/workflows/profile-cards.yml -->
+<img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 
-<br/>
+<img src="https://streak-stats.demolab.com/?user=prerna-phadnis&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="GitHub streak" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prerna-phadnis&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+  <img width="100%" src="./profile/snake.svg" alt="contribution snake eating the commit graph" />
+</picture>
 
-</div>
+<br/><br/>
 
----
-
-## Contribution Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prerna-phadnis&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</div>
-
----
+<sub>made with ☕, curiosity &amp; a few too many tokens</sub>
 
 </div>
